@@ -1,13 +1,13 @@
 # 👋 Hey, I'm Robart Phukan!
 
-### 🚀 Aspiring Software Engineer | CSE Student | Developer
+###  Aspiring Software Engineer | CSE Student | Developer
 
 I'm passionate about programming, problem-solving, software development, and exploring new technologies.
 
-- 💻 Currently learning Data Structures & Algorithms
-- 🌱 Exploring Full Stack Web Development
-- 🧠 Practicing C++ and Python
-- ⚡ Building projects and improving my development skills
+-  Currently learning Data Structures & Algorithms
+-  Exploring Full Stack Web Development
+-  Practicing C++ and Python
+-  Building projects and improving my development skills
 
 ---
 
