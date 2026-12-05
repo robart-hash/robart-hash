@@ -50,17 +50,13 @@ I'm passionate about programming, problem-solving, software development, and exp
 
 ---
 
-## 📊 GitHub Statistics
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=robart-hash&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=robart-hash&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
-<p align="center">
- <img src="https://github-stats-extended.vercel.app/api?username=robart-hash&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-</p>
 
 ---
 
